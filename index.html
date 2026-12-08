@@ -1,0 +1,257 @@
+<!Doctype html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width" initial-scale="1.0"/>
+        <title>St. Martins De Porres</title>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+        <div class="nav">
+            <div class="col-3">
+                <a class="nav-link logo" href="#">
+                    <img class="logo-img" src="./img/logo.png" alt="Logo"/>
+                    <h3 class="logo-txt">St. Martins De Porres</h3>
+                </a>
+            </div>
+                
+            <div class="tabs col-6">
+                <ul class="tab-list">
+                    <li id="leadership" onmouseenter="displayleadership()" onmouseleave="hideleadership()" class="tab-list-item"><a href="" class="nav-link tab-link">Leadership ▾</a></li>
+                    <li id="communities" onmouseenter="displaycommunities()" onmouseleave="hidecommunities()" class="tab-list-item"><a href="" class="nav-link tab-link">Communities ▾</a></li>
+                    <li id="societies" onmouseenter="displaysocieties()" onmouseleave="hidesocieties()" class="tab-list-item"><a href="" class="nav-link tab-link">Societies ▾</a></li>
+                    <li id="fellowship" onmouseenter="displayfellowship()" onmouseleave="hidefellowship()" class="tab-list-item"><a href="#" class="nav-link tab-link">Fellowship ▾</a></li>
+                </ul>
+            </div>
+
+            <!-- <div class="right col-3">
+                <search class="nav-search">Type here</search>
+            </div> -->
+        </div>
+        <div class="sub-menu" id="subMenu">
+            <div id="leadershipContainer" class="sub-menu-container">
+                <div class="col-3 sub-menu-image-area">
+                    <img class="sub-menu-image" src="./img/leadership.jpg" alt="">
+                    <button onclick="" type="button" class="sub-menu-btn">Learn more</button>
+                </div>
+                <div class="col-9 sub-menu-text-area">
+                    <div class="row">
+                        <div class="col-3">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">Councils</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Parish Council</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Laity Council</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Laity Council</li> </a>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">Committees</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Accounting Committee</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Catechetical Committee</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Laity Committee</li></a>
+                            </ul>
+                        </div>
+                        <div class="col-4">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">Administrative Staff</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Catechists</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Secretaries</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Accountants</li></a>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="communitiesContainer" class="sub-menu-container ">
+                <div class="col-3 sub-menu-image-area">
+                    <img class="sub-menu-image" src="./img/communities.jpg" alt="">
+                    <button type="button" class="sub-menu-btn">Learn more</button>
+                </div>
+                <div class="col-9 sub-menu-text-area">
+                    <div class="row">
+                        <div class="col-3 ">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">North</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">North 1</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">North 2</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">North 3</li></a>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">South</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">South 1</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">South 2</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">South 3</li></a>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">East</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">East 1</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">East 2</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">East 3</li></a>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-3">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">West</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">West 1</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">West 2</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">West 3</li></a>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">Central</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Central 1</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Central 2</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Central 3</li></a>
+                            </ul>
+                        </div>
+                        <div class="col-3"></div>
+                    </div>
+                </div>
+            </div>
+            <div id="societiesContainer" class="sub-menu-container ">
+                <div class="col-3 sub-menu-image-area">
+                    <img class="sub-menu-image" src="./img/societies.jpeg" alt="">
+                    <button type="button" class="sub-menu-btn">Learn more</button>
+                </div>
+                <div class="col-9 sub-menu-text-area">
+                    <div class="row">
+                        <div class="col-3 ">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">Societies</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Christian Mothers</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">St. Theresah</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Lectors and Ushers</li></a>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <ul style="margin-top: 44px;" class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">CCR</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item" >Knights of Marshal</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Knights of St. John</li></a>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <ul style="margin-top: 44px;" class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">St. Martin's Choir</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">St. Gregory's Choir</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Catholic Women</li></a>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="fellowshipContainer" class="sub-menu-container ">
+                <div class="col-3 sub-menu-image-area">
+                    <img class="sub-menu-image" src="./img/fellowship.jpg" alt="">
+                    <button type="button" class="sub-menu-btn">Learn more</button>
+                </div>
+                <div class="col-9 sub-menu-text-area">
+                    <div class="row">
+                        <div class="col-3 ">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">Masses</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Sunday Masses</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Weekday Masses</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Special Masses</li></a>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">Devotions</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Eucharistic Adoration</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item" >Marian Devotions</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item"></li></a>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">Week Celebrations</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Chatechetical Week</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Laity Week</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item"></li></a>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-3 ">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">Feasts and Celebrations</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Easter</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Christmas</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item"></li></a>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <ul class="sub-menu-list">
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-head">Seasons</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Advent</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Christmas</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item" >Ordinary Time</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Lent</li></a>
+                                <a class="sub-menu-link" href=""><li class="sub-menu-list-item">Easter</li></a>
+                            </ul>
+                        </div>
+                        <div class="col-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <script>
+
+            function displayleadership () {
+                subMenu.style.display = 'flex';
+                leadershipContainer.style.display = 'flex';
+            }
+
+            function hideleadership () {
+                subMenu.style.display = 'none';
+                leadershipContainer.style.display = 'none';
+            }
+
+
+            function displaycommunities () {
+                subMenu.style.display = 'flex';
+                communitiesContainer.style.display = 'flex';
+            }
+
+            function hidecommunities () {
+                subMenu.style.display = 'none';
+                communitiesContainer.style.display = 'none';
+            }
+
+            
+            function displaysocieties () {
+                subMenu.style.display = 'flex';
+                societiesContainer.style.display = 'flex';
+            }
+
+            function hidesocieties () {
+                subMenu.style.display = 'none';
+                societiesContainer.style.display = 'none';
+            }
+            
+            
+            function displayfellowship () {
+                subMenu.style.display = 'flex';
+                fellowshipContainer.style.display = 'flex';
+            }
+
+            function hidefellowship () {
+                subMenu.style.display = 'none';
+                fellowshipContainer.style.display = 'none';
+            }
+
+        </script>
+    </body>
+</html>
